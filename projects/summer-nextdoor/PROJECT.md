@@ -361,3 +361,105 @@ This continuation is a **documentation-only append to this existing file on `pro
 Earlier prepared local drafts and the draft inside the source ZIP were never the durable GitHub update; this later saved continuation supersedes their incomplete stopping-point status. Do not claim the prototype source itself was committed merely because this handoff was saved. The delivered ZIP contains its own source/test manifest and hashes above; preserve it, and scope any later source-code save separately.
 
 For a new conversation, load this full file and especially section 10 before asking for more history. Resume at **the already-downloaded Python install on the ASUS**, then verify the core preview, then the real hybrid worker/model/desktop work. Avoid repeating the C:/D: debate, reinstalling the Dell, restarting the call center, inventing a chosen agent/free cloud allowance, or describing this core-only package as the final Nextdoor operator.
+
+
+---
+
+## 11. Latest continuation — Base44 bridge, real computer, AI-brain decision and owner callback handoff (2026-11-27)
+
+**READ THIS LATEST CHECKPOINT BEFORE REPEATING SECTION 10'S PYTHON INSTALL OR THE OLDER DELL WORK ORDER.** This continuation records later owner reports, checked documentation, corrections and the current stopping point. It is a documentation-only save, not activation or deployment. All earlier content is retained. No credentials, customer records, private connection addresses or private-repository identifiers are added.
+
+### 11.1 Where the owner has actually reached
+
+- The owner supplied the local Hybrid dashboard address and pasted its loaded Operational report and Outcome-learning evidence. They identify `SUMMER_HYBRID_CORE_ALPHA001`, STOP on, no workers, empty activity/follow-up/memory-version collections, zero verified consultations/jobs and false cloud/model/Nextdoor flags. The page says no desktop/model/booking adapter is connected. This is owner-provided evidence that the core preview now opens and loads reports. Do not send the owner back to downloading or installing Python just because section 10 ended there. The assistant did not independently inspect the ASUS runtime or Python version.
+- The owner reports having a Base44 Pro plan and a Base44 credential. The credential is not a separate model-provider key and is not evidence of an allocated VM. Its value was not requested or provided. Plan/account permissions have not been independently authenticated here.
+- The owner is working on a Base44 bridge app. Their latest pasted builder update says the hardware specs are now labeled as recommendations, that this custom app allocates no machine merely by displaying those numbers, and that the terminal/desktop pages show only measurements reported by the connected agent. This is a reported UI change, not this assistant's live inspection or proof that an agent is connected.
+- No Base44 app/editor/preview URL, readable app source, authenticated Base44 session, actual bridge status screen, machine identifier or fresh worker heartbeat has yet been supplied to this assistant. Do not invent any of them or claim a connection succeeded.
+- The owner previously mentioned key-related setup and adding Summer to a computer. Its purpose and target remain unidentified. Do not assume either that no machine exists or that the setup definitely provided SSH, a running VM or desktop control. Identify existing work before creating duplicates; never ask for the private key.
+
+### 11.2 The three connections must not be confused
+
+1. **Assistant to Base44:** authorized access to inspect or manage the owner's specific app. This has not been established.
+2. **Base44 bridge to operator computer:** an authenticated worker running on the intended local or cloud machine, returning real status and serving permitted terminal/desktop operations. This has not been verified.
+3. **AI brain to tools/worker:** a real model and agent runtime that reason, read context and request actions. Pairing a bridge does not automatically configure a brain, install an Ollama model, or create an independent scheduler.
+
+The earlier hybrid direction keeps the ASUS lightweight for controls/reports and puts the heavy, independently running work on a suitable remote computer. That remote target has not been identified or connected by this assistant. It is not automatically the ASUS, and opening Base44 does not grant control of the ASUS. Local testing is possible only after choosing that computer and explicitly installing/authorizing the relevant worker. Local operation requires it powered on and awake. To continue while the ASUS is closed, all required live inference, browser, scheduler and operational state must remain available elsewhere.
+
+The useful workspace is a modern private desktop/browser with a real terminal, not a retro emulator or a simulated command window. A full desktop is the owner's desired visible experience; Nextdoor-only browser automation does not technically require a full desktop OS. A web app that resembles an OS is not by itself a real private operator computer.
+
+### 11.3 Brain selection — original Bench intent, later alternatives, no silent substitution
+
+The owner clarified that they meant **Bench itself as Summer's brain**, not simply a Bench-like interface. The assistant had drifted into a replacement local-model design before validating that request. Any earlier unconditional promise of a free, always-on Bench brain was premature.
+
+Bench demonstrably provides reasoning and connected tools in this conversation. Checks of its actual product page and general Composio documentation did not establish a supported way for this specific Bench chat to run as Summer's independently invoked 24/7 background brain at $0. The general Composio SDK examples bring a separate model/client and agent loop; they do not prove that this chat can be embedded as that service. Do not confuse the unrelated toolkit named Bench with the Bench chat product.
+
+The owner then requested deeper research into better options, specifically Microsoft Power Automate, and later asked about Ollama. **No final replacement brain or model was selected or installed.** Ollama is a runtime for compatible models, not a model by itself and not a download of this Bench model. Actual tool/vision quality, model size, context, latency, privacy and hardware performance still require selection and testing. Base44 also provides built-in AI and Superagents billed against workspace credits; a Base44 key alone does not establish that any particular model, quota or worker is configured.
+
+The assistant is to handle the technical model evaluation/configuration as part of an approved build, not repeatedly push the unresolved selection back onto the owner. Do not describe research, an API key or memory storage as a connected reasoning model.
+
+Sources: https://composio.dev/bench/composio-bench ; https://docs.composio.dev/docs/quickstart.md ; https://docs.base44.com/Getting-Started/superagent
+
+### 11.4 Important Base44 correction — its products have different capabilities
+
+The owner said Base44 showed desktop/terminal options. The exact screen still needs inspection. Base44 must not be dismissed as only the historical booking front door.
+
+Current official documentation describes **Base44 Superagents** with memory, selectable chat/automation models, scheduled/triggered workflows, a cloud browser, and an **agent computer** rolling out gradually. The agent computer uses the same computer/browser across an owner's conversations; the owner can watch and take over to complete normal sign-in or verification. Availability in this owner's account and actual Nextdoor compatibility remain unverified. A documented product capability is not an end-to-end acceptance test.
+
+This Superagent computer is different from the owner's **custom Base44 bridge app** and from an app's **development sandbox**. The custom bridge's resource labels do not provision hardware. The development sandbox can run commands and edit app code, but it can idle down and is not evidence of an always-on production desktop.
+
+Official Base44 account MCP is at `https://app.base44.com/mcp`, uses OAuth, scopes the connection to a chosen workspace and requires Builder or higher. The owner-reported Pro plan may satisfy that requirement, but it was not authenticated here. Access to private app data/code still needs authorization. MCP access during app development is also distinct from the deployed app's runtime integrations.
+
+Tool discovery exposed no native Base44 connection or supported custom-MCP attachment action for this Bench session. An official CLI fallback was investigated; its temporary setup stopped at a dependency-security check before login. No Base44 OAuth/device-code authorization completed, no key was collected, and no Base44 app was read or edited through that route. Do not bypass the dependency protection or claim that supplying an app URL alone grants private access.
+
+Base44's backend remote-browser SDK is another separate feature: the checked reference documents fresh sessions, no Base44-managed state retention between them, per-minute credit use and a maximum session lifetime of 900 seconds. Do not apply that SDK limit to the separate Superagent computer, or claim that either automatically provides unlimited free continuous monitoring.
+
+Sources: https://docs.base44.com/superagents/browser-control ; https://docs.base44.com/superagents/setting-up-workflows ; https://docs.base44.com/superagents/customizing-your-superagent ; https://docs.base44.com/developers/backend/overview/mcp-server ; https://docs.base44.com/developers/app-code/sandbox/overview ; https://docs.base44.com/developers/references/sdk/docs/interfaces/browser
+
+### 11.5 Free budget and research findings — no provider silently selected
+
+The owner clarified that a virtual-card rejection was not a reason to exclude every provider requiring card verification. **The no-card-only filter is withdrawn.** The $0 additional-spend target remains unchanged. No payment, upgrade, metered resource or auto-renewing trial is authorized by having a card available or by saving this benchmark.
+
+Recent comparison used no-credit public research calls and read original documentation; no VM, hosted browser, model inference or trial was launched. Useful findings for later rechecking:
+
+- **Base44:** current personal Free-workspace limits include up to 5 message credits/day and 25/month. Superagent messages/workflows use credits; work stops or skips runs when credits run out. An existing paid plan is not unlimited inference, and actual remaining credits must be checked. Do not promise 24/7 coverage merely because a workflow schedule is saved.
+- **Microsoft:** Power Automate has local/attended capabilities, but the desired unattended route uses paid Process/Hosted Process licensing. Copilot Studio has real AI computer-use capabilities, with per-step Copilot Credit consumption. Cloud PC evaluation allowances are not permanent unlimited free production capacity. Do not dismiss Microsoft as having no AI computer use, or describe its trial/paid tiers as free 24/7 operation.
+- **Open-source candidates:** Hermes, browser-use, Microsoft UFO, Agent S and Open Interpreter were researched as components. Free source code does not pay for inference or hosting and does not prove the Nextdoor workflow works. Current Hermes docs describe native Windows support, cron, MCP, browser and computer-use tools; do not blindly repeat old WSL-only instructions. No candidate was installed or tested on the owner's hardware.
+- **Oracle:** Always Free remains a hosting candidate subject to eligibility, home-region capacity, compatible images and idle reclamation. The detailed free-tier pages checked list A1 resources equivalent to 2 OCPUs/12 GB, while a separate Arm overview still lists older higher hour quotas. Verify the console's actual entitlement rather than promise the old 4-CPU/24-GB allowance. No Oracle computer was created or connected here.
+- **Mola:** pricing checked lists a Free persistent Omarchy computer, 20 GB retained disk and 10 running hours/month. The site also documents desktop/browser/terminal, MCP and bounded jobs. This is a possible limited test workspace, not proof of free 24/7 capacity; do not assume Ubuntu is included on the Free plan merely because it is available elsewhere in the product.
+- **Switchboard:** pricing advertises no-card Free access with 60 Linux minutes/day, 2 vCPUs, 4 GB RAM and 2 GB storage. Account-specific real-compute/agent access still needs verification. This is not continuous free operation.
+- **Railway:** the ongoing Free allowance is small, with sleeping/resource/credit limits and services stopping when the allowance runs out. It is not equivalent to unlimited always-on desktop hosting. **Northflank** currently requires a payment method despite its free resource allowance; that affects signup, not automatic exclusion after the owner's clarification. **Modal** has monthly compute credits, but whole-stack cost, timeouts, persistence and eligibility were not validated for Summer.
+- Current **Hugging Face** docs require a paid plan to create ordinary Docker/Gradio compute Spaces, despite CPU Basic's no-hourly-hardware-fee wording. Limited exceptions do not establish a private always-on desktop. **AWS WorkSpaces** and **Windows 365** introductory offers are limited trials/hours, not permanent free desktops. Existing Render web services must not be repurposed blindly; their free plan's sleep and storage limits do not establish an operator computer.
+
+Research references: https://docs.base44.com/Account-and-billing/Credits ; https://learn.microsoft.com/en-us/power-automate/desktop-flows/requirements ; https://www.microsoft.com/en/power-platform/products/power-automate/pricing ; https://learn.microsoft.com/en-us/microsoft-copilot-studio/computer-use ; https://hermes-agent.nousresearch.com/docs/user-guide/windows-native ; https://hermes-agent.nousresearch.com/docs/user-guide/features/computer-use ; https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm ; https://cloud.mola.sh/pricing ; https://switchboard.computer/pricing ; https://docs.railway.com/pricing/free-plan ; https://huggingface.co/docs/hub/spaces-overview
+
+### 11.6 Resource recommendations are conditional, not allocations
+
+For a browser/desktop/worker whose reasoning uses a hosted API, the assistant recommended approximately 4 vCPU, 8 GB RAM and 60-80 GB persistent SSD; a limited test may use 2 vCPU, 4 GB RAM and 40 GB storage. No dedicated GPU is required merely to use hosted inference. These are engineering recommendations, not measured resources, purchased hardware or provider entitlements. A free 2-vCPU machine with more RAM may be worth testing; actual model/browser performance is not guaranteed by a label.
+
+If Ollama runs a useful local model, especially a vision/tool model with a large context, size and test that actual model first. Do not imply the hosted-API recommendation guarantees local AI performance. The ASUS's owner-reported i5-13500H/8 GB readings remain in section 10.2; do not request the same hardware panels again or restart the resolved C:/D: discussion. New telemetry must identify the actual operator computer, which may be different.
+
+### 11.7 Urgent callback handoff is a required feature, not yet live
+
+When a lead/customer explicitly asks Summer to call them, Summer must flag an urgent human handoff and promptly notify the owner/team after detecting the request, so a human can call or reply in Nextdoor. No purchased AI-calling service is needed just to implement this internal handoff.
+
+The alert should contain the source conversation link, exact request, relevant service/context, and any name, phone number or preferred time the customer voluntarily supplied. Do not infer missing contact details, trigger on 'do not call me', enrich private numbers, or mark a callback complete without evidence. Preserve opt-outs and avoid duplicate routine outreach while a human handoff is pending.
+
+Keep request, notification, acknowledgement and handled states distinct. Report queued/failed/uncertain notification outcomes; no false delivered status or blind repeated sends. 'Immediate' means after actual detection; polling gaps, worker downtime and unavailable channels must remain visible. The owner notification destination, channel and live-test scope have not been confirmed. Do not silently use a historical address or assume the support inbox is the separate owner destination. No alert was sent or enabled in this review. Customer details and credentials must remain out of this public document.
+
+### 11.8 Exact next step and permission boundary
+
+The owner asked to connect the existing bridge, then requested this benchmark save and said okay. Reuse the existing bridge rather than create another demo. **The immediate missing input is the Base44 app/editor/preview URL or a redacted Bridge Setup screenshot.** The URL identifies the app; it is not itself authorization to read private data or execute commands.
+
+First inspect existing connection instructions and status, establish which computer any installed worker points to, and obtain a read-only identity/health receipt: target identity, OS, recent heartbeat and measured resources. Confirm whether desktop, terminal, model and booking/email adapters are actually reachable. Treat unset/expired/unreachable as visible states, not green success. Do not assume 'this computer' means the ASUS has been approved for control.
+
+Before enabling terminal/desktop actions, state the exact target and permissions and obtain confirmation. Before live posts/comments/messages, notifications, bookings, payments or destructive file operations, obtain the required exact-action confirmation. This checkpoint save is not blanket approval for them. Keep the last-reported Core STOP state distinct from a tested remote Stop acknowledgement.
+
+Do not expose the loopback-only core dashboard or its token publicly, disable firewall/security controls, create a tunnel, replace credentials, install a model, provision a VM, or modify original Dell/Summer merely to make a connection appear healthy. A cloud backend cannot reach the owner's localhost just because its URL is typed into Base44. Use a deliberately designed authenticated bridge and verified transport when approved.
+
+Normal 24/7 operation, when delivered, must belong to the runtime rather than this live chat. First demonstrate one real computer connection and safe read-only browser/terminal evidence; then connect/evaluate the selected brain, business knowledge, Nextdoor reader, owner handoff and existing booking/CRM boundaries. Test actual outcomes, restart/offline/Stop/restore and credit exhaustion before claiming readiness.
+
+### 11.9 What this save changes
+
+This owner-confirmed save appends only this project-specific continuation to `projects/summer-nextdoor/PROJECT.md` on the existing `project/summer-nextdoor` branch. It preserves the entire earlier file. It does not merge to main, replace BRAIN.md, edit application code/workflows, publish a Base44 app, connect a computer, activate a model, start outreach, send an alert, create a booking or change billing.
+
+The Core Alpha 001 source package and historical 64-test offline receipt remain the previously delivered artifact described in section 10.5. They were not rerun here and must not be counted as live acceptance or a new application source commit. Earlier local benchmark drafts were not GitHub saves. The accompanying Git commit is the durable documentation checkpoint; it does not automatically load this memory into a future chat or into Summer's runtime.
