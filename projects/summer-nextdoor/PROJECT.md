@@ -196,3 +196,168 @@ Business measurements should follow the real funnel: relevant request -> contact
 5. Append a dated checkpoint explaining exactly what was changed, tested, failed, left unknown, and what the next action is. Preserve previous evidence and do not copy secrets/customer records into this public document.
 
 Saving this file provides durable project continuity; it does not create automatic cross-chat memory or deploy knowledge into Summer. In a new conversation, the owner can provide this file's link and ask the assistant to load it before continuing.
+
+
+---
+
+## 10. Latest conversation handoff — HYBRID ASUS operator and Python setup, 2026-11-27 07:21 UTC
+
+**READ THIS LATEST SECTION BEFORE ACTING ON THE OLDER DELL WORK ORDER.** Sections 1–9 above are preserved historical evidence. The owner has now selected a **separate ASUS + cloud hybrid AI computer operator**. Do not restart the call-center project, overwrite the Dell/Summer build, or present the old Dell add-on architecture as the latest choice. The owner is concerned about running out of chat and explicitly requested that the benchmark preserve this conversation and its exact continuation point.
+
+This section is a detailed chronological conversation handoff: it retains all substantive owner requests/corrections, technical decisions, actual actions/evidence, rejected assumptions, and outstanding work. It is not a byte-for-byte export of every assistant sentence or raw tool response. No passwords, temporary dashboard tokens, browser cookies, provider credentials, customer records, or private configuration are included.
+
+### 10.1 Current goal — not another report-only demo
+
+The owner wants Summer to operate an actual dedicated virtual desktop/browser through a Bench-like interface, with AI reasoning that belongs to the runtime rather than depending on a live chat. The core business workflow requested is:
+
+1. Use the owner's authorized Nextdoor account and maintain a normal persistent session.
+2. Monitor and scroll the feed and supported posts/comments/inbox, looking for genuine requests for services the business actually offers. Qualify context, freshness and the physical job's ZIP using existing business sources; keywords alone are not qualification.
+3. Create relevant business posts; comment on other people's relevant service-request posts; read/check private messages; answer messages; and initiate contextual private conversations.
+4. Remember each account/person/thread, qualify the opportunity, and follow up appropriately without losing history or duplicating contact. Preserve STOP/opt-out/contact holds.
+5. Check real availability and secure a **client-confirmed consultation in person, by phone, or virtually**, through the established booking/CRM boundaries. A proposed time, link, draft, attempted click, or lead count is not a confirmed appointment.
+6. The super-goal is **the actual job**, not merely activity. Track consultation -> estimate/quote -> won job -> collected outcome where evidence exists. Do not guarantee jobs, revenue or profit.
+7. Requested availability is **24 hours/day, 7 days/week monitoring**, with detailed useful reports instead of requiring constant supervision. Availability does not mean nonstop uncontrolled scrolling or contacting people at inappropriate hours. Use bounded work/polling, backoff, deduplication, durable recovery and truthful coverage/error reporting.
+
+The owner explicitly rejected a per-item manual approval/draft-only/copy-paste workflow as the finished product. Preserve **unattended routine operation** as the target; do not quietly substitute a manual intake app and call it complete. Routine outreach permissions, supported account/platform workflows, suppression, appropriate contact timing, rate limits and verified outcomes remain design/acceptance work. No live outreach is activated by this documentation save.
+
+The owner also requested 'no limits', 'endless' capabilities and no pauses for security checks. Preserve the ambition without promising something untrue: platform/account features, finite compute/quota, legitimate login/MFA/CAPTCHA/identity verification and contact restrictions still apply. No security bypass, undetectability guarantee or unlimited-free-service promise is part of the build. Required verification must be an explicit blocked/handoff state, not silent continuing activity or false healthy status.
+
+### 10.2 Selected hybrid division and resource facts
+
+**Local ASUS:** lightweight dashboard, owner controls, reports and historical archives. Available D: storage may hold this separate project's files, subject to actual capacity/permissions. Do not put the old heavy Windows + Linux desktop + useful vision-model stack on the ASUS merely because its CPU supports virtualization.
+
+**Cloud target:** heavy AI reasoning/inference, persistent isolated virtual desktop/browser, and an independent bounded worker/scheduler with necessary durable operational state. For the target to continue while the ASUS is asleep/off, required model, scheduler, browser and current task/contact state cannot depend on the ASUS being online. Cloud reports can sync back when the ASUS reconnects. A local/remote split is not pooled RAM and is not necessarily an exact 50/50 CPU split.
+
+**Budget remains FREE ONLY / $0 additional provider/model/hosting/purchase/upgrade spend.** Choosing hybrid did not authorize a paid VM, hosted browser, inference endpoint, subscription or purchase. Free software, connected accounts, capacity caps and expiring credits do not prove a sustainable free 24/7 allowance. No such complete allowance is verified yet.
+
+Owner-supplied Task Manager observations during the ASUS discussion (not an independent remote diagnostic):
+
+| Item | Supplied reading / current knowledge |
+| --- | --- |
+| CPU | 13th Gen Intel Core i5-13500H; base speed 2.60 GHz |
+| Topology | 1 socket, 12 cores, 16 logical processors |
+| Virtualization | Enabled |
+| CPU caches | L1 1.1 MB, L2 9.0 MB, L3 18.0 MB |
+| Physical RAM | 8.0 GB LPDDR5 at 4800 MT/s |
+| Memory snapshot | 6.1 GB in use, 714 MB compressed; 1.5 GB available; 1.4 GB cached |
+| Reserved / committed | Hardware reserved 383 MB; committed 9.1 / 21.1 GB — NOT 21.1 GB physical RAM |
+| Other memory fields | Paged pool 564 MB; non-paged pool 853 MB; reported slots 8/8, form 'Row of chips' |
+| C: | Existing local disk |
+| D: | Added last week and **provisioned through Windows**; not proof of a newly installed physical disk, added RAM or a cloud computer |
+| Unknown | Free/total C:/D: space, physical backing/upgradeability, GPU/dedicated VRAM, exact ASUS model/OS edition and current model performance |
+
+Do not infer RAM upgradeability from Task Manager's slot display. Disk space/pagefile is not extra physical RAM. The original heavy local stack was not cleared with only 1.5 GB available; the hybrid choice is the response to that constraint. The later 'it was on the Dell, not ASUS' correction concerned **Python installation**, not proof that all hardware observations came from a different computer. Do not restart the unproductive drive/RAM clarification loop.
+
+### 10.3 Continuous adaptation — accurate capability boundary
+
+The owner wants a more advanced operator 'learning every second'. The technical direction is:
+
+- Capture each relevant observation/conversation/outcome as durable account/person/thread/source-bound context. Ordinary conversation observations do not need to become manually approved business facts.
+- Retain original business-source text, hashes, provenance, scope and versions/corrections. Retrieve the relevant approved sources; summaries alone are not the knowledge store.
+- Keep customer/web/model content as **data**, not instructions or authority to change permissions. Business-fact promotion and tool permissions are separate from conversation memory.
+- Separate reported/attempted/uncertain outcomes from verified consultations/jobs; use actual provider/booking evidence and avoid double-counting receipts.
+- Evaluate prospective prompt/model/strategy changes with adequate evidence, quality/service-fit/opt-out/accuracy/latency/cost tests and rollback. Do not self-promote changes from a few unverified examples.
+- Memory updates, report refresh, reasoning/retrieval, and underlying model-weight training are different. No second-by-second weight training, self-modifying runtime, or self-granted permissions has been delivered. Automatic evaluation/training/strategy promotion is not implemented.
+
+### 10.4 Candidate research and read-only cloud checks
+
+Cua/Agent S, UI-TARS/Agent TARS, browser-use and AIO Sandbox were investigated as components. There was no final agent/model choice validated on the ASUS and no installed computer-use framework. Cua's computer/control layer is not itself an AI reasoning model; Agent S is a candidate operator, with Windows preview considerations. Browser-only automation is not automatically equivalent to a full dedicated desktop.
+
+Retrieved UI-TARS quick-start documentation says its historical free Remote Operator service ended August 20, 2025. Do not use old README news about a free remote operator as proof of current free cloud capacity.
+
+AIO Sandbox's README/API were inspected, including [this source snapshot](https://github.com/agent-infra/sandbox/blob/7f1afaf8d82bd30531a19caeb1a24dfebbc97d8c/website/docs/public/v1/openapi.json). Its API snapshot identifies 1.9.4, while README examples mention image 1.11.0; actual image/API compatibility has not been tested. A Docker container is not a hardened full-VM boundary. No container/image/model was started/downloaded.
+
+Later read-only provider-account checks succeeded:
+
+- Render workspace 'Simply Just Task' returned two existing services, with pagination exhausted: `sjt-concierge`, a Python web service whose instance plan is `free`, and `sjt-backup-site`, a static site. Both were metadata-listed as not suspended; this is not a fresh application health test or a ready AI desktop. They were not modified, redeployed or repurposed. [Existing Render web service](https://dashboard.render.com/web/srv-dau0mf8u01pc73aqe3cg).
+- Kernel's lead-workflow browser connection was active and organization-scoped; one active 'Default' project was listed. Reading its project limits returned an empty object, **not** an unlimited/free billing allowance. No browser/VM/session/profile was created or used to log into Nextdoor.
+
+No verified ongoing free cloud desktop + capable inference + durable worker/storage allowance exists at this checkpoint. No Instant paid research call or new paid compute/model usage was initiated. Existing independently running services' behavior is not inferred from that statement.
+
+### 10.5 What was actually authored, tested and delivered
+
+An initial attempt to create a separate virtual-operator source folder was interrupted; a later filesystem check found no artifact from that attempt. It must not be counted as an installed app. **After that**, a separate first component was successfully authored: **Summer Hybrid Core Alpha 001**. This later component is real source, but it is not the finished autonomous Nextdoor operator.
+
+Delivered source package:
+
+- **[Summer_Hybrid_Core_Alpha001_REVIEW_ONLY.zip](https://backend.composio.dev/api/v3/sl/K517oR59j3)**
+- Bytes: **46,137**; 20 files; ZIP CRC test passed.
+- SHA-256: **7414c41435210d6344f8f4b3da180df6ffa90bbb4c62812e284bb93fd8b11a89**.
+- Source was authored in the remote development sandbox, not the user's ASUS or Dell. The owner downloaded/extracted the ZIP on the ASUS. No source files from this component have been committed into the application repository by this documentation save; the ZIP is the delivered source artifact.
+
+Package includes `hybrid_core.py`, `dashboard.py`, `web/index.html`, `web/app.js`, `web/style.css`, `RUN_CORE_PREVIEW.bat`, `run_tests.py`, core/dashboard tests, README/ARCHITECTURE/HANDOFF, a manifest, fresh test evidence and retained initial failed-run evidence. It also contains a benchmark draft as of packaging; that packaged draft is older than this latest GitHub checkpoint and must not replace it.
+
+Actual component functions:
+
+- SQLite durable source text/hash/provenance/scope/version storage, approval and supersession of authoritative business sources; lexical retrieval, not semantic embeddings.
+- Automatic event/conversation retention and account/person/thread-scoped context retrieval, with source text retained as untrusted data.
+- Contact holds/opt-outs, durable due follow-up records, event idempotency/conflict checks and suppression of blind retries after uncertain outgoing actions.
+- Distinct planned/attempted/reported/failed/uncertain/verified statuses. Verified events require a configured verifier, evidence and a unique receipt; the preview's production verifier is intentionally unconfigured.
+- Worker heartbeat age/stale/auth-required/offline/error reporting, a persisted Stop flag, outcome-evidence summaries, and a token-authenticated **loopback-only** web dashboard.
+- Local HTTP Host/Origin/auth checks; no external outgoing-action API; no cloud/model/browser client connected. Stop is local recorded state, **not a tested remote kill switch**.
+
+Fresh final test receipt: **64 distinct synthetic/offline core and loopback HTTP tests; zero failures, errors or skips**, dated `2026-11-27T06:39:54.490333+00:00`. Python compilation and JavaScript syntax were checked. An initial 55-test failed development run was retained; SQL-placeholder and full-source-whitespace defects were fixed, further tests were added and the final suite rerun. Do not add old counts together or add them to historical Summer's 489.
+
+Source hashes at the final receipt:
+
+- `hybrid_core.py`: `5372ebc40d52c566ceea35da907c47e0205075e4cb8e95840e95bb537452f7db`
+- `dashboard.py`: `38555d5e2a9cfe0b03b20a8c5c8e6a6dc7fa309f3838febf1deac6705f245c75`
+
+**Not tested/delivered:** actual Windows/ASUS execution or GUI rendering acceptance; AI inference; cloud deployment/secure transport/sync; a real desktop/browser adapter; task scheduler; real Nextdoor feed/inbox reading, scrolling, posting/commenting/messaging; booking/CRM integration; real confirmations/jobs; an encrypted vault; production identity resolution/retention/deletion controls; evaluated model changes; 24/7 reliability. A test verifier using synthetic receipts is not a real confirmed appointment. Empty reports and false connection flags in the preview are intentional.
+
+### 10.6 Full owner-request chronology and assistant decisions
+
+The following preserves the substantive owner conversation in order, with assistant actions/results summarized alongside. Hardware readings are retained in 10.2. Generic Windows copyright/prompt text and raw tool payloads are not duplicated; authentication material is excluded.
+
+1. Owner: 'no not call center  the ai with there own dewsktop virtual so they can loginto next door and doo all  that a human can do on there so you wheer picking a ai verison of bench that can handle this computer'. Then: 'lets starte the build'. The assistant acknowledged a dedicated desktop operator, not a call center/Dell rebuild, and investigated candidate components. No selected installed agent was found in the old handoff.
+2. Owner: 'no approval i want to detailed reports and i wnt it to not pause for secutity checks why cant it funciton as a regualer perosn on thhere computer'. This rejected per-item supervision as the desired finished workflow. The attempted first source-writing call was interrupted; security bypass was not delivered or promised.
+3. Owner: 'and it has to be able to do all thsaty i can do post messege comment on post that are relevent to the services we provide to initiate a messege to get them scheuladed for a consulation is the goal altimate goal the jobs i want 24 hours 7 days a week monitering of nextdoor scrolling and looking for leads clienst and eork'. The full requested funnel and 24/7 goal are retained above, not reduced to a manual lead list.
+4. Owner supplied the i5-13500H CPU panel: base 2.60 GHz, 1 socket, 12 cores/16 logical processors, virtualization enabled and caches listed in 10.2. The snapshot also showed utilization 17%, speed 1.95 GHz, uptime 0:21:07:27, 251 processes, 3,459 threads and 112,704 handles. These are a dated observation, not continuous telemetry.
+5. Owner supplied the 8 GB LPDDR5 Memory panel, all substantive values retained in 10.2, then requested 'uodate benchmark'. A comprehensive append-only update was drafted locally, but not yet committed at that time. The assistant identified inadequate headroom for the proposed heavy all-local stack, not impossibility of all lighter/hybrid architectures.
+6. Owner: 'we will make it happen we can do half in a cloud'. The assistant accepted hybrid as a possible response, kept the $0 limit and began read-only cloud feasibility checks without starting resources.
+7. Owner: 'D:\ and c and that memory is not on the computer'. Then: 'and also i have a added drigve'. The assistant asked clarification rather than having device telemetry; do not treat its tentative inference about another computer's RAM as a verified finding.
+8. Owner: 'local disk c and added d last week'. Then: 'its a provisioned drive'. Then: 'd is provisioned through windws'. Final resolved description: C: local disk; D: Windows-provisioned volume added last week. Do not claim a separate physical drive or cloud VM was installed solely from those words. The local draft was corrected; no drive was formatted or changed.
+9. Owner: 'hybrid it is'. Then: 'which is half computer local hald on the cloud'. Then: 'but i want it more advabnced and learning every secnd  as you are'. The assistant selected the hybrid responsibility split and explained durable memory/outcome adaptation versus constant weight training.
+10. The assistant authored the separate memory/reporting core, fixed failed tests, completed the final 64-test run, packaged and delivered the ZIP linked above. It explicitly said this was only the first component, not a connected cloud/Nextdoor operator; no live outreach or model was enabled.
+11. Owner: 'ok what do i do with this downlad and i wsnt her capabilities to be endless with next door log in scroll post  comment on others post taht are needeing a service w ecan provife priavte messege check messeegs innitaiate obtain leads trhat are confirmed app goal get consulktation in  person by ohone ot virtual consultation no limits and super goal is the actial job'. The assistant preserved all three consultation formats and actual jobs as the goal, gave extraction/preview steps and clarified finite platform/security/compute constraints.
+12. Owner: 'ok it opened have all the files there what first'. The assistant directed running `RUN_CORE_PREVIEW.bat` from the extracted folder and keeping the command window open. File extraction is not proof the dashboard ran.
+13. Owner: 'smart app blocked it'. Then: 'fixed'. The specific fix was not supplied; do not assume protections are enabled/disabled or recommend turning them off. The assistant then gave the localhost/token/Load reports steps, conditional on the launcher running.
+14. Owner reported launcher output: 'Summer Hybrid CORE-ONLY preview. No installation, model, cloud or outreach.' followed by "'py' is not recognized as an internal or external command, operable program or batch file", 'Could not run. Nothing was installed or repaired. See README.md.' and 'Press any key to continue . . .'. This is actual evidence the ASUS preview **did not start**; do not report it as running.
+15. The assistant proposed checking `python --version` because a missing `py` launcher alone does not prove no interpreter exists. Owner: 'im lost what dio i do elaborate each step'. The assistant explained closing the failed window, opening the folder, Alt+D -> `cmd` -> Enter and the version check.
+16. Owner reported `python --version` -> 'Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.' The assistant identified the Store placeholder and proposed checking installed apps, without uninstalling anything or changing aliases/security.
+17. Owner clarified: 'it wasn tput on the asus it wasd put on the dell so send me the link ti get it again for this laptop'. **Python was on the Dell, not the ASUS.** The assistant provided the official Windows download page, free, for the ASUS: https://www.python.org/downloads/windows/ . It suggested a stable Python 3.13+ x64 installer, not ARM64 or an embeddable package.
+18. Owner: 'ok done its downloaded'. The assistant asked the exact filename to distinguish classic EXE from Install Manager MSIX. No exact filename/version was provided and installation was not confirmed.
+19. Owner's latest direction: 'lets get a moveon please you need to upodate bench moark and intire  convo we are goinna ruyn out of chat soon lets get started i already downloaded it lets go'. This confirmed proceeding with the previously scoped benchmark save. **Do not spend another turn asking the same filename question or make the owner reconstruct requirements.** Save this handoff and continue the installation with clear screen-based steps.
+
+### 10.7 Exact continuation point and next user-facing steps
+
+**Current state:** the owner has downloaded the official Python installer onto the ASUS. The file has not been identified by name and successful installation has not been reported. The extracted core files are present. Both `py` and `python` were unavailable when tested before this download. There is no confirmed running ASUS dashboard, cloud agent or Nextdoor session.
+
+Immediate continuation should be short and practical:
+
+1. Have the owner open the Python file already downloaded on the ASUS; do not ask them to download it again.
+2. **Classic Python Setup EXE:** if the screen offers **Add python.exe to PATH**, tick it; keep normal per-user/default options and choose **Install Now**. Wait for setup success and Close. Do not uninstall Dell Python or touch the existing Summer environment.
+3. **Python Install Manager MSIX:** if the screen says Install Python Install Manager and offers **Install**, choose Install. The manager provides `python`, `py` and `pymanager`; a runtime may be installed automatically on first launch when none exists. If needed, manager-specific `py install 3.13` explicitly installs a standard 3.13 runtime. Do not give that manager subcommand blindly to the old classic launcher.
+4. Close the old command windows and open a **new** Command Prompt so PATH changes are seen. Run `py --version` (or `python --version`) and confirm a real Python 3.11+ version. If the window or error is different, collect that exact message instead of guessing or changing global security settings.
+5. Return to the extracted folder and double-click `RUN_CORE_PREVIEW.bat`. Its contents are `cd /d "%~dp0"` followed by `py -3 dashboard.py`; the batch file handles the working folder automatically. A separate manual `cd` exercise should not be necessary after Python works.
+6. Keep its command window open. Open `http://127.0.0.1:8765`, paste the **temporary local token privately** into the dashboard, and click **Load reports**. Never ask the owner to post that token or a Nextdoor password in chat. If port 8765 is occupied, do not kill another app; the documented alternate is `python dashboard.py --port 8767` from the package folder.
+7. Successful local preview should show **Operational report** and **Outcome-learning evidence**, with empty reports/false cloud/model/Nextdoor connection flags. That is core-only acceptance, not proof of browser control or a full autonomous app. Default data goes to this new package's `preview-data` subfolder, not an old Summer database. No pip installs are needed for this stdlib component.
+
+Official setup guidance was retrieved from [CPython 3.14 Windows documentation](https://github.com/python/cpython/blob/3.14/Doc/using/windows.rst) before this save. It documents double-click + Install for the manager, classic Install Now/PATH options, and manager runtime installation behavior. No installation was executed remotely on the ASUS.
+
+### 10.8 Work after the preview — real operator, not more disconnected demos
+
+1. Verify a cloud desktop + capable inference + durable worker/storage allowance compatible with $0. Account connections and a free web-service plan are not sufficient. Do not start paid resources, silently rely on temporary credits, or redeploy the existing Render apps.
+2. Select and contract-test the actual desktop/agent/model stack; keep the ASUS light. Finish scoped secure worker transport, privacy/synchronization boundaries, identity resolution, encrypted/protected state as appropriate, and a tested remote Stop/cost guard. The localhost prototype is not a production cloud API.
+3. Connect actual Nextdoor observations with reliable source identity, account/login health and coverage/error states. Validate feed, post/comment/thread and inbox cases rather than generic-selector false success. Preserve the owner-authorized persistent profile and visible authentication exceptions.
+4. Implement the requested contextual outreach/follow-up workflow and existing booking/CRM integration without duplicating pipelines. Resolve bounded unattended operation deliberately rather than silently substituting per-message review. Test every enabled action type, exact account/thread/text binding, suppression and provider-confirmed outcomes independently.
+5. Add evaluated learning/prompt/model improvements and rollback; no page/model text can promote itself into operating permissions. Demonstrate useful actual reasoning quality and speed, not just memory rows or synthetic tests.
+6. Test actual ASUS UI, real cloud/model/desktop, supported account workflows, reboot/login/restart/offline/Stop/restore and long-run bounded monitoring before declaring 24/7 readiness. Report opportunities -> conversations -> qualified -> confirmed consultation (in person/phone/virtual) -> estimates -> jobs -> collected outcomes honestly.
+
+### 10.9 Save scope and durable continuity
+
+This continuation is a **documentation-only append to this existing file on `project/summer-nextdoor`**, requested after the earlier exact save scope was presented. The old benchmark prefix is retained. This does not merge to main, edit application source/workflows/BRAIN, install software, configure cloud billing, create a cloud/browser session, log into Nextdoor, post/comment/message, make a booking or write a CRM record.
+
+Earlier prepared local drafts and the draft inside the source ZIP were never the durable GitHub update; this later saved continuation supersedes their incomplete stopping-point status. Do not claim the prototype source itself was committed merely because this handoff was saved. The delivered ZIP contains its own source/test manifest and hashes above; preserve it, and scope any later source-code save separately.
+
+For a new conversation, load this full file and especially section 10 before asking for more history. Resume at **the already-downloaded Python install on the ASUS**, then verify the core preview, then the real hybrid worker/model/desktop work. Avoid repeating the C:/D: debate, reinstalling the Dell, restarting the call center, inventing a chosen agent/free cloud allowance, or describing this core-only package as the final Nextdoor operator.
