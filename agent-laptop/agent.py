@@ -8,7 +8,8 @@ LEADS_CSV = DATA / "leads.csv"; SEEN_JSON = DATA / "seen.json"
 logging.basicConfig(filename=DATA / "agent.log", level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
 log = logging.getLogger("sjt")
 BOOKING = "https://cal.com/simply-just-task/simplybook"; PHONE = "(352) 849-2344"
-SERVICES = {"handyman": ["handyman","furniture assembly","tv mounting","mount","install","toilet","window ac","drywall","door","fence","paint","odd job","home repair"], "cleaning": ["cleaning","cleaner","house cleaning","deep clean","move out"], "lawn": ["lawn","landscap","yard","mow","trim","palm","tree","garden","bush"], "pressure": ["pressure wash","power wash","driveway clean"], "errands": ["errand","pickup","delivery","concierge","home watch","house sitting","pet sitting","dog walking","senior","help moving"], "engine": ["mower","lawnmower","small engine","toro"]}
+SERVICES = {
+"handyman": ["handyman","furniture assembly","tv mounting","mount","install","toilet","window ac","drywall","door","fence","paint","odd job","home repair"], "cleaning": ["cleaning","cleaner","house cleaning","deep clean","move out"], "lawn": ["lawn","landscap","yard","mow","trim","palm","tree","garden","bush"], "pressure": ["pressure wash","power wash","driveway clean"], "errands": ["errand","pickup","delivery","concierge","home watch","house sitting","pet sitting","dog walking","senior","help moving"], "engine": ["mower","lawnmower","small engine","toro"]}
 INTENT = ["looking for","recommend","need someone","need","help","any recommendations","who do you use","estimate","quote","can anyone","does anyone know"]
 SKIP = ["lost dog","lost cat","found dog","found cat","politics","election","for sale","moving sale","lost pet","found pet","sponsored"]
 def score_post(text, age_min=60):
@@ -23,7 +24,8 @@ def score_post(text, age_min=60):
     elif age_min <= 1440: score += 5
     return min(score, 100)
 def draft_comment(first, job):
-    return f"Hi {first}, I'm Anthony - I run Simply Just Task right here in Apopka. I can help with {job}. Happy to take a look first and give you a straight starting range, no pressure. Book: {BOOKING} or {PHONE}. What's the timing you're hoping for?"
+    return (f"Hi {first}, I'm Summer, Simply Just Task's AI assistant. "
+            f"We may be able to help with {job}. What ZIP code is the job in?")
 def now_et(): return datetime.datetime.now(ET)
 def in_window(dt=None):
     dt = dt or now_et(); return 7 <= dt.hour < 22
@@ -68,7 +70,12 @@ def run_once():
         elif sc >= 70: append_lead({"time_et": now_et().isoformat(), "source": "Nextdoor", "score": sc, "status": "watch", "text": post["text"][:500], "draft_comment": "", "url": post["url"]})
     save_seen(seen)
     p = DATA / f"report_{now_et().strftime('%Y%m%d_%H%M')}.txt"
-    p.write_text(f"SJT Nextdoor Report {now_et().isoformat()}\nReal leads >=80: {leads}\nDraft-only. No send. Review data/leads.csv, approve: go comment <Name>", encoding="utf-8")
+    p.write_text(f"SJT Nextdoor Report {now_et().isoformat()}\nReal leads >=80: {leads}\nDraft-only. No send. Review data/leads.csv. Exact-post queue: python agent.py workflow --help. No sends.", encoding="utf-8")
     print(p.read_text()); print("Report:", p)
 if __name__ == "__main__":
-    argparse.ArgumentParser().parse_args(); run_once()
+    import sys
+    if len(sys.argv) > 1 and sys.argv[1] == "workflow":
+        from lead_workflow import main as workflow_main
+        workflow_main(sys.argv[2:])
+    else:
+        argparse.ArgumentParser().parse_args(); run_once()
